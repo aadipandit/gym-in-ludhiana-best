@@ -1,0 +1,8 @@
+{
+  "name": "Prime Elite Gym - Ludhiana",
+  "description": "A premium, high-end gym website for Prime Elite Gym in Ludhiana, featuring AI fitness assistance, personalized workout generators, and a dark, energetic aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
